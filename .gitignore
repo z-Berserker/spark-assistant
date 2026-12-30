@@ -1,0 +1,14 @@
+/node_modules
+/unpackage/dist
+/dist
+/.idea
+.env.dev
+.env
+.env.*
+!.env.example
+/界面预览
+/演示视频.mp4
+/软件系统详细设计说明书.docx
+/项目开发总结报告.docx
+/星火大模型对话助手构建.pdf
+/项目改进方案.md

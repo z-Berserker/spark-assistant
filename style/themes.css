@@ -1,0 +1,255 @@
+/* ============================================================
+   星火小助手 · 主题变量表（Theme Tokens）
+   ------------------------------------------------------------
+   · 所有颜色、圆角、字体都集中在变量里，index.css / highlight.css
+     只引用变量，不写死颜色。
+   · 新增主题：复制一个 [data-theme="xxx"] 块并改成自己的配色，
+     再到 utils/theme.js 的 THEMES 数组里登记即可。
+   ============================================================ */
+
+/* ---------- 1. 星火蓝（默认 · 明亮清爽） ---------- */
+:root,
+[data-theme="spark"] {
+  color-scheme: light;
+
+  --font-sans: "HarmonyOS Sans SC", "Microsoft YaHei UI", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+
+  --bg: #edf1f8;
+  --bg-glow-1: rgba(59, 124, 255, 0.2);
+  --bg-glow-2: rgba(124, 92, 255, 0.14);
+
+  --panel: rgba(255, 255, 255, 0.86);
+  --panel-solid: #ffffff;
+  --border: rgba(37, 74, 150, 0.1);
+  --shadow: 0 12px 32px rgba(37, 74, 150, 0.1);
+
+  --text: #172033;
+  --text-2: #5f6f8a;
+
+  --accent: #3b7cff;
+  --accent-strong: #2a66e6;
+  --accent-soft: rgba(59, 124, 255, 0.1);
+  --accent-glow: rgba(59, 124, 255, 0.3);
+  --accent-text: #ffffff;
+  --ring: rgba(59, 124, 255, 0.25);
+
+  --user-bubble: linear-gradient(135deg, #3b7cff 0%, #5b6bff 100%);
+  --user-text: #ffffff;
+  --user-shadow: 0 6px 16px rgba(59, 124, 255, 0.28);
+  --assistant-bubble: #f2f5fb;
+  --assistant-text: #1c2740;
+  --assistant-border: rgba(37, 74, 150, 0.08);
+
+  --chip-bg: #ffffff;
+  --chip-border: rgba(37, 74, 150, 0.16);
+  --avatar-border: rgba(59, 124, 255, 0.18);
+
+  --danger: #ef4444;
+  --danger-strong: #dc2626;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --code-bg: #0f172a;
+  --code-head: #1b2438;
+  --code-border: rgba(148, 163, 184, 0.18);
+  --code-text: #e2e8f0;
+  --code-lang: #8fa3c0;
+  --code-keyword: #7dd3fc;
+  --code-string: #fca5a5;
+  --code-comment: #7c8aa3;
+  --code-function: #fde68a;
+  --code-number: #86efac;
+
+  --scroll-thumb: rgba(37, 74, 150, 0.22);
+}
+
+/* ---------- 2. 机甲橙（深空钢灰 · 硬朗机械） ---------- */
+[data-theme="mecha"] {
+  color-scheme: dark;
+
+  --font-sans: "Bahnschrift", "Microsoft YaHei UI", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+
+  --bg: #0c0f14;
+  --bg-glow-1: rgba(255, 168, 32, 0.13);
+  --bg-glow-2: rgba(56, 189, 248, 0.07);
+
+  --panel: rgba(22, 27, 36, 0.92);
+  --panel-solid: #171c25;
+  --border: rgba(255, 176, 32, 0.18);
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+
+  --text: #e9eff8;
+  --text-2: #8d9bb0;
+
+  --accent: #ffb020;
+  --accent-strong: #ffc04d;
+  --accent-soft: rgba(255, 176, 32, 0.12);
+  --accent-glow: rgba(255, 143, 60, 0.25);
+  --accent-text: #14161a;
+  --ring: rgba(255, 176, 32, 0.28);
+
+  --user-bubble: linear-gradient(135deg, #ffb020 0%, #ff8f3c 100%);
+  --user-text: #15171b;
+  --user-shadow: 0 6px 18px rgba(255, 143, 60, 0.25);
+  --assistant-bubble: #1c232e;
+  --assistant-text: #e6edf6;
+  --assistant-border: rgba(255, 176, 32, 0.14);
+
+  --chip-bg: #11151c;
+  --chip-border: rgba(255, 176, 32, 0.28);
+  --avatar-border: rgba(255, 176, 32, 0.35);
+
+  --danger: #ff5c5c;
+  --danger-strong: #ff3b3b;
+  --danger-soft: rgba(255, 92, 92, 0.14);
+
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-pill: 6px;
+
+  --code-bg: #090c11;
+  --code-head: #141a23;
+  --code-border: rgba(255, 176, 32, 0.16);
+  --code-text: #d8e0ea;
+  --code-lang: #ffb020;
+  --code-keyword: #ffb020;
+  --code-string: #7ee0b8;
+  --code-comment: #5f6f85;
+  --code-function: #6fc3ff;
+  --code-number: #ff8f6b;
+
+  --scroll-thumb: rgba(255, 176, 32, 0.3);
+}
+
+/* 机甲主题专属小细节：标题前缀 + 顶栏战术橙边 */
+[data-theme="mecha"] .brand h1::before {
+  content: "// ";
+  font-family: var(--font-mono);
+  color: var(--accent);
+}
+[data-theme="mecha"] .topbar {
+  border-left: 3px solid var(--accent);
+}
+
+/* ---------- 3. 极光夜（深邃夜幕 · 青紫霓虹） ---------- */
+[data-theme="aurora"] {
+  color-scheme: dark;
+
+  --font-sans: "HarmonyOS Sans SC", "Microsoft YaHei UI", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+
+  --bg: #070b1a;
+  --bg-glow-1: rgba(94, 234, 212, 0.16);
+  --bg-glow-2: rgba(139, 92, 246, 0.22);
+
+  --panel: rgba(15, 23, 42, 0.72);
+  --panel-solid: #0f172a;
+  --border: rgba(148, 163, 184, 0.16);
+  --shadow: 0 16px 40px rgba(2, 6, 23, 0.55);
+
+  --text: #e6ecf8;
+  --text-2: #8d9bb8;
+
+  --accent: #5eead4;
+  --accent-strong: #2dd4bf;
+  --accent-soft: rgba(94, 234, 212, 0.1);
+  --accent-glow: rgba(94, 234, 212, 0.22);
+  --accent-text: #03211d;
+  --ring: rgba(94, 234, 212, 0.25);
+
+  --user-bubble: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  --user-text: #ffffff;
+  --user-shadow: 0 6px 18px rgba(99, 102, 241, 0.35);
+  --assistant-bubble: rgba(30, 41, 59, 0.85);
+  --assistant-text: #e2e8f5;
+  --assistant-border: rgba(148, 163, 184, 0.14);
+
+  --chip-bg: rgba(15, 23, 42, 0.85);
+  --chip-border: rgba(148, 163, 184, 0.24);
+  --avatar-border: rgba(94, 234, 212, 0.25);
+
+  --danger: #f87171;
+  --danger-strong: #ef4444;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --code-bg: #0a1020;
+  --code-head: #151f36;
+  --code-border: rgba(94, 234, 212, 0.14);
+  --code-text: #dbe4f5;
+  --code-lang: #5eead4;
+  --code-keyword: #7dd3fc;
+  --code-string: #f9a8d4;
+  --code-comment: #64748b;
+  --code-function: #a5b4fc;
+  --code-number: #86efac;
+
+  --scroll-thumb: rgba(148, 163, 184, 0.3);
+}
+
+/* ---------- 4. 护眼纸（低饱和暖调 · 久看不累） ---------- */
+[data-theme="paper"] {
+  color-scheme: light;
+
+  --font-sans: "HarmonyOS Sans SC", "Microsoft YaHei UI", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+
+  --bg: #edf0e6;
+  --bg-glow-1: rgba(47, 143, 106, 0.14);
+  --bg-glow-2: rgba(214, 158, 74, 0.12);
+
+  --panel: rgba(252, 251, 245, 0.88);
+  --panel-solid: #fbfaf3;
+  --border: rgba(60, 84, 64, 0.12);
+  --shadow: 0 10px 28px rgba(60, 84, 64, 0.1);
+
+  --text: #223026;
+  --text-2: #66766b;
+
+  --accent: #2f8f6a;
+  --accent-strong: #257a59;
+  --accent-soft: rgba(47, 143, 106, 0.1);
+  --accent-glow: rgba(47, 143, 106, 0.25);
+  --accent-text: #ffffff;
+  --ring: rgba(47, 143, 106, 0.22);
+
+  --user-bubble: linear-gradient(135deg, #2f8f6a 0%, #4ca57a 100%);
+  --user-text: #ffffff;
+  --user-shadow: 0 6px 16px rgba(47, 143, 106, 0.25);
+  --assistant-bubble: #f3f1e5;
+  --assistant-text: #2a352c;
+  --assistant-border: rgba(60, 84, 64, 0.1);
+
+  --chip-bg: #fffdf6;
+  --chip-border: rgba(60, 84, 64, 0.18);
+  --avatar-border: rgba(47, 143, 106, 0.22);
+
+  --danger: #d9534f;
+  --danger-strong: #c0392b;
+  --danger-soft: rgba(217, 83, 79, 0.12);
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --code-bg: #1f2b25;
+  --code-head: #2a3a32;
+  --code-border: rgba(255, 255, 255, 0.08);
+  --code-text: #e3ece4;
+  --code-lang: #9fd8bd;
+  --code-keyword: #8fd3ff;
+  --code-string: #ffc9a3;
+  --code-comment: #7d968a;
+  --code-function: #ffe08a;
+  --code-number: #b6e3a8;
+
+  --scroll-thumb: rgba(60, 84, 64, 0.25);
+}

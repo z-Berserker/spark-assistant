@@ -1,0 +1,20 @@
+{
+  "name": "xinhuo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "backend": "node server/index.js",
+    "console": "node console/controller.js"
+  },
+  "devDependencies": {
+    "vite": "^4.4.5"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "crypto-js": "^4.1.1"
+  }
+}
